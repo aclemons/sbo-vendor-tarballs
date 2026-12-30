@@ -14,17 +14,17 @@ to trust my tarballs and can re-create them yourself to verify.
 
 ## Convention
 
-| Item        | Format                          | Example                    |
-| ----------- | ------------------------------- | -------------------------- |
-| Release tag | `<pkg>-<version>`               | `runc-1.4.5`               |
-| Asset name  | `<pkg>-<version>-vendor.tar.gz` | `runc-1.4.5-vendor.tar.gz` |
+| Item        | Format                          | Example                      |
+| ----------- | ------------------------------- | ---------------------------- |
+| Release tag | `<pkg>-<version>`               | `gopls-0.25.0`               |
+| Asset name  | `<pkg>-<version>-vendor.tar.gz` | `gopls-0.25.0-vendor.tar.gz` |
 
 ## Generating a tarball for a project using google-go-lang
 
-    scripts/make-go-vendor.sh <pkg> <version> <tarball-url>
+    scripts/make-go-vendor.sh <pkg> <version> <tarball-url> [module-subdir]
 
     # example
-    OUTDIR=/tmp/out scripts/make-go-vendor.sh runc 1.4.5 https://github.com/opencontainers/runc/archive/v1.4.5/runc-1.4.5.tar.gz
+    OUTDIR=/tmp/out scripts/make-go-vendor.sh gopls 0.25.0 https://github.com/golang/tools/archive/gopls/v0.25.0/tools-gopls-v0.25.0.tar.gz gopls
 
 The output should be stable for the same go version, so you should get the same
 checksum in that case. The release notes will indicate what go version was used.
