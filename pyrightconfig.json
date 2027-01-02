@@ -1,0 +1,7 @@
+{
+  "disableBytesTypePromotions": true,
+  "reportMatchNotExhaustive": "error",
+  "reportUnnecessaryTypeIgnoreComment": "error",
+  "typeCheckingMode": "strict",
+  "pythonVersion": "3.9"
+}
